@@ -1,0 +1,189 @@
+Service Revenue Tracking
+Case study
+Service Revenue Tracking
+Case study
+Contents
+1
+Problem Statement
+2
+1.1
+Objectives
+2
+1.2
+The analysis should answer the following:
+2
+2
+Dataset Description
+3
+2.1
+Dataset 1: Invoices
+3
+2.2
+Dataset 2: Customers
+3
+2.3
+Dataset 3: Services
+3
+2.4
+Dataset 4 (Optional): Calendar
+3
+3
+Data Model Overview
+4
+3.1
+Relationships
+4
+4
+Key Metrics (KPIs)
+4
+4.1
+Dashboard Requirements
+4
+4.2
+Dashboard: Revenue Performance Overview
+4
+4.3
+Expected Insights
+4
+5
+Deliverables
+5
+Problem Statement
+The organization delivers subscription-based services to customers across multiple regions.
+Although revenue data exists across billing and customer systems, the information is 
+scattered across different sources
+, making it difficult to understand:
+Overall revenue performance
+Revenue contribution by service offerings
+Customer and regional revenue distribution
+The business requires a 
+centralized analytical view
+ to monitor revenue trends and support data-driven decision-making.
+Objectives
+The objectives of this analysis are to:
+Provide a consolidated view of service revenue
+Identify high-performing service plans
+Analyze
+ revenue contribution by customer segments
+Track revenue trends over time
+Enable leadership to compare revenue across regions
+The analysis should answer the following:
+What is the 
+total revenue
+ generated?
+Which 
+service plans
+ contribute the most to revenue?
+How is revenue distributed across 
+customer types
+?
+How does revenue trend 
+month over month
+?
+Which 
+regions
+ generate the highest revenue?
+Dataset Description
+The analysis is based on data from 
+three different source systems
+, represented as separate datasets.
+Dataset 1: Invoices
+File Name:
+ Invoices.xlsx
+Column Name
+Description
+Invoice_ID
+Unique invoice identifier
+Invoice_Date
+Date of invoice
+Customer_ID
+Customer identifier
+Service_ID
+Service identifier
+Billing_Type
+Monthly / Annual
+Revenue_Amount
+Invoice revenue
+Dataset 2: Customers
+File Name:
+ Customers.xlsx
+Column Name
+Description
+Customer_ID
+Unique customer identifier
+Customer_Type
+SMB / Enterprise
+Industry
+Customer industry
+Region
+Customer location
+Dataset 3: Services
+File Name:
+ Services.xlsx
+Column Name
+Description
+Service_ID
+Unique service identifier
+Service_Plan
+Basic / Standard / Premium
+Service_Category
+Core / Add-on
+Service_Start_Date
+Service launch date
+Dataset 4 (Optional): Calendar
+File Name:
+ Calendar.xlsx
+Column Name
+Description
+Date
+Calendar date
+Year
+Year
+Month
+Month
+Month_Name
+Month name
+Quarter
+Quarter
+Data Model Overview
+Relationships
+Customers (1) → Invoices (Many) using 
+Customer_ID
+Services (1) → Invoices (Many) using 
+Service_ID
+Calendar (1) → Invoices (Many) using 
+Invoice_Date
+Data Model Type:
+ Star schema
+.
+Key Metrics (KPIs)
+The following KPIs are required:
+Total Revenue
+Average Revenue per Invoice
+Revenue by Service Plan
+Revenue by Customer Type
+Monthly Revenue
+Dashboard Requirements
+Dashboard: Revenue Performance Overview
+The dashboard should include:
+KPI Cards: Total Revenue, 
+Avg
+ Revenue per Invoice
+Bar Chart: Revenue by Service Plan
+Donut Chart: Revenue by Customer Type
+Line Chart: Monthly Revenue Trend
+Bar Chart: Revenue by Region
+Slicers: Date, Service Plan, Region
+Expected Insights
+The analysis should enable insights such as:
+Premium service plans generate higher revenue than basic plans
+Enterprise customers contribute a significant share of revenue
+Revenue patterns show monthly or seasonal variations
+Certain regions consistently outperform others
+Deliverables
+Power BI report file (.
+pbix
+)
+One-page executive dashboard
+Documentation of the Dashboard
+Summary of key insights and observations
